@@ -47,5 +47,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/emendir/QR-ScanGen
-        tag: v2.2.0
-        commit: 646d872999da3425755cebaee9e541c36f9d4f43
+        tag: v2.3.1
+        commit: 734a6cdd175b47c189b6f7f22e6454dc9ad364a3
